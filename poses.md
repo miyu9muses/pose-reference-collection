@@ -101,7 +101,7 @@
 - 着地メモ：等身では上背部の丸まり（N24）が弱く、うつむきの読みが中心になった。
 - 指定文："standing with weight evenly on both legs, the feet slightly apart front and back, the pelvis tilted forward, the upper back rounded with the head dropped forward, a slight arch remaining at the waist, the figure's right arm bent with the hand at the chest, the left arm hanging at the side, head bowed, gaze down at the ground."
 
-## 中腰
+## 中腰・しゃがむ
 
 ### 中腰-1（C1）
 
@@ -210,7 +210,7 @@
 - 着地メモ：ちびは前屈の深さ不足。等身は後ろ交差・つま先立ち・足裏見せ・頭の前方突出が揃った。
 - 指定文："standing almost entirely on the figure's left leg with the knee straight and the foot flat on the floor, the figure's right leg crossed behind with the knee bent and the toes extended, resting on tiptoe with the heel raised and the sole showing, bending forward about ninety degrees at the hips, the pelvis high and tilted forward with the hips pushed back, the back rounded, the head reaching far forward beyond the supporting foot, both arms hanging forward with the elbows slightly bent and the hands at the knees and shins, head down, gaze at the floor."
 
-## 膝
+## 膝をつく
 
 ### 膝-1（K1）
 
@@ -314,7 +314,7 @@
 - 系：PT-X21
 - 指定文："kneeling on both knees with both shins stretched back along the floor, the trunk folded forward from the knees, the pelvis high above the knees, the spine rounded from the waist to the chest, the figure's right arm stretched straight down with the hand placed flat on the floor, sharing the weight with the knees, the figure's left arm bent beneath the chest, head bowed deeply, gaze down, the weight resting between the knees and the hand."
 
-## 座
+## 座る
 
 ### 座-1（S1）
 
@@ -421,7 +421,7 @@
 - 系：PT-X22
 - 指定文："sitting on the floor with the figure's right knee raised and the foot flat on the floor, the figure's left leg folded beneath the body, the pelvis resting on the floor, the trunk leaning forward toward the raised knee with the spine rounded, the shoulder on the raised-knee side higher, the figure's right arm bent with the hand at the shoulder and chin, the left arm lowered with the hand beside the knee, head bowed, gaze down, the weight resting between the hips and the raised foot."
 
-## 寝
+## 寝る
 
 ### 寝-1（L1）
 
