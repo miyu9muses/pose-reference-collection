@@ -1,0 +1,745 @@
+[
+ {
+  "id": "T1",
+  "source_name": "立つ-1",
+  "category": "立つ",
+  "plain": "両脚をそろえてまっすぐ立つ基本の立ち姿。腕は体の横に自然に下ろし、正面を向く。",
+  "vocab": [
+   "N20"
+  ],
+  "verdict_chibi": "成立",
+  "verdict_tall": "成立",
+  "note": "",
+  "series": null,
+  "spec": "standing upright with weight evenly on both legs, feet together, the pelvis level, the spine straight, both arms hanging at the sides with the hands beside the thighs, head facing forward."
+ },
+ {
+  "id": "T2",
+  "source_name": "立つ-2",
+  "category": "立つ",
+  "plain": "脚をそろえて立ち、胸を張って片手を耳元へ。横顔で顎を少し上げた立ち姿。",
+  "vocab": [
+   "N5",
+   "N7"
+  ],
+  "verdict_chibi": "成立",
+  "verdict_tall": "成立",
+  "note": "",
+  "series": null,
+  "spec": "standing with the chest lifted and the waist slightly arched, the chest twisted slightly against the pelvis, the figure's right arm bent with the hand at the ear, the left arm hanging at the side with the hand beside the hip, head in profile, chin slightly raised, gaze forward."
+ },
+ {
+  "id": "T3",
+  "source_name": "立つ-3",
+  "category": "立つ",
+  "plain": "片脚に体重をかけ、もう片脚は膝を緩めてそっと添える。両腕を胸の前で組み、片手を顎に当てる。",
+  "vocab": [
+   "N1",
+   "N21"
+  ],
+  "verdict_chibi": "部分成立",
+  "verdict_tall": "部分成立",
+  "note": "添え脚（N21）が「横に添える」より前交差気味にずれた（特にちび）。腕組みは両トラックで着地。",
+  "series": null,
+  "spec": "standing with weight on the figure's left leg, the left leg straight, the pelvis above the left foot, the figure's right leg resting beside it with the knee loose and the foot flat on the ground, both arms folded in front of the chest, the right hand at the chin and the left arm supporting it at the waist, head in profile, gaze forward and slightly down."
+ },
+ {
+  "id": "T4",
+  "source_name": "立つ-4",
+  "category": "立つ",
+  "plain": "両脚をそろえて直立し、両手を体の前で重ねる、行儀のよい立ち姿。",
+  "vocab": [
+   "N20"
+  ],
+  "verdict_chibi": "成立",
+  "verdict_tall": "成立",
+  "note": "",
+  "series": null,
+  "spec": "standing upright with weight evenly on both legs, feet together, the pelvis level, both arms hanging in front of the body with both hands overlapped in front of the pelvis, head facing forward and turned very slightly, gaze diagonally forward."
+ },
+ {
+  "id": "T5",
+  "source_name": "立つ-5",
+  "category": "立つ",
+  "plain": "片脚で立ち、もう片脚は膝を緩めて外へ開く。腰が傾いて体がS字になり、片腕を頭の上へ、もう片手を腰に当てる。",
+  "vocab": [
+   "N1",
+   "N4",
+   "N7",
+   "N9"
+  ],
+  "verdict_chibi": "部分成立",
+  "verdict_tall": "部分成立",
+  "note": "ちびは先行試行（条件B）で部分成立3/4・不成立1/4。カタログ収録にあたり2026-11-26に同一指定で両体型の素体見本を追加生成して検品：ちび・等身とも骨格（支持脚・骨盤の傾き・S字・頭上の腕）は着地。等身は左手が腰ではなく太ももに着いたため部分成立とした。",
+  "series": null,
+  "spec": "standing with weight on the figure's left leg, the left leg straight, the pelvis sits directly above the left foot, the pelvis tilted with the left hip higher and the right hip lower, the spine curving in a shallow S with a slight arch at the waist, the chest twisted slightly against the pelvis, the shoulder line tilted opposite to the pelvis with the figure's right shoulder higher and the left shoulder lower, the figure's right leg relaxed with the knee loose, opened outward with the toes pointing outward and lightly placed on the ground, the figure's right arm raised overhead with the elbow bent and the hand resting on top of the head, the left hand on the hip, head facing forward, chin slightly tucked."
+ },
+ {
+  "id": "T6",
+  "source_name": "立つ-6",
+  "category": "立つ",
+  "plain": "前に出した脚で立ち、後ろの脚は膝を曲げてつま先立ちで添える。胸を前に出した立ち姿。",
+  "vocab": [
+   "N1",
+   "N5",
+   "N22"
+  ],
+  "verdict_chibi": "部分成立",
+  "verdict_tall": "部分成立",
+  "note": "後方つま先添え（N22）に歩行風のずれが混ざり、等身では脚の前後が交差気味になって後脚の着き方が曖昧になった。",
+  "series": null,
+  "spec": "standing with weight on the figure's left leg placed in front, the left knee straight, the pelvis above the left foot and tilted forward, the chest pushed forward, the figure's right leg behind with the knee bent, resting on tiptoe with the heel raised, both arms hanging at the sides, head in profile, gaze forward."
+ },
+ {
+  "id": "T7",
+  "source_name": "立つ-7",
+  "category": "立つ",
+  "plain": "片脚に体重をかけ、もう片脚を前に添える。腰が傾き、片手を腰に当てた横向きの立ち姿。",
+  "vocab": [
+   "N1",
+   "N2",
+   "N4",
+   "N7"
+  ],
+  "verdict_chibi": "部分成立",
+  "verdict_tall": "部分成立",
+  "note": "腰の手と遊脚の前方添えは着地したが、骨盤の傾き（N4）の読みが弱く（等身で中程度、ちびで弱い）、胸の浅いねじれも弱い域に留まった。",
+  "series": null,
+  "spec": "standing with weight on the figure's left leg, the left leg straight, the pelvis sits directly above the left foot, the pelvis tilted with the left hip higher and the right hip lower, the spine in a shallow S with a slight arch at the waist, the chest twisted slightly against the pelvis, the figure's right leg resting in front with the knee loose, the left hand on the hip with the elbow out, the right arm hanging at the side, head in profile, gaze forward."
+ },
+ {
+  "id": "T8",
+  "source_name": "立つ-8",
+  "category": "立つ",
+  "plain": "片脚で立ち、もう片脚を前で交差させてつま先立ち。体を深くねじり、片手を顎の近くへ、もう片腕は体の後ろへ。",
+  "vocab": [
+   "N1",
+   "N4",
+   "N8",
+   "N10"
+  ],
+  "verdict_chibi": "部分成立",
+  "verdict_tall": "部分成立",
+  "note": "前交差（N10）は全件で明確に着地し、あごの手も指定どおりの側に揃った。一方で深いねじれと骨盤の傾きは弱〜中程度に留まる。",
+  "series": null,
+  "spec": "standing with weight on the figure's left leg, the left leg straight, the pelvis sits directly above the left foot, the pelvis tilted with the left hip higher and the right hip lower and pushed forward, the figure's right leg crossed in front of the left leg, knee bent, resting on tiptoe with the heel raised, the chest twisted deeply to the figure's left against the pelvis, the figure's right hand raised near the chin, the left arm stretched down behind the body with the hand open, head turned to the figure's left, chin slightly tucked."
+ },
+ {
+  "id": "T9",
+  "source_name": "立つ-9",
+  "category": "立つ",
+  "plain": "片脚で立ち、もう片脚を前で交差させてつま先立ち。片腕を真上に伸ばし、もう片手を頬に当て、体全体が上へ伸びる。",
+  "vocab": [
+   "N4",
+   "N9",
+   "N10",
+   "N23"
+  ],
+  "verdict_chibi": "成立",
+  "verdict_tall": "成立",
+  "note": "骨盤の傾きは弱〜中程度に留まるが、腕・交差・肩ラインの束の読みは立つ系で最も強い。",
+  "series": null,
+  "spec": "standing with weight on the figure's right leg, the right leg straight, the pelvis above the right foot, tilted with the right hip higher and the left hip lower, the figure's left leg crossed in front, knee bent, resting on tiptoe with the toes extended and the heel raised, the spine bending slightly to the figure's left as the body lengthens upward, a slight arch at the waist, the shoulder line tilted with the right shoulder much higher and the left shoulder lower, the figure's right arm stretched straight up overhead with the hand open, the left arm bent with the hand at the cheek, head turned to the figure's left, gaze forward and slightly down."
+ },
+ {
+  "id": "T10",
+  "source_name": "立つ-10",
+  "category": "立つ",
+  "plain": "両脚で立つが、背中の上部が丸まって頭が前に倒れた、うつむき加減の立ち姿。片手は胸元へ。",
+  "vocab": [
+   "N5",
+   "N24"
+  ],
+  "verdict_chibi": "成立",
+  "verdict_tall": "部分成立",
+  "note": "等身では上背部の丸まり（N24）が弱く、うつむきの読みが中心になった。",
+  "series": null,
+  "spec": "standing with weight evenly on both legs, the feet slightly apart front and back, the pelvis tilted forward, the upper back rounded with the head dropped forward, a slight arch remaining at the waist, the figure's right arm bent with the hand at the chest, the left arm hanging at the side, head bowed, gaze down at the ground."
+ },
+ {
+  "id": "C1",
+  "source_name": "中腰-1",
+  "category": "中腰",
+  "plain": "膝を少し曲げ、腰を後ろへ突き出して深く前屈する。頭が足より前に出て、両腕は膝の前へ垂れる。",
+  "vocab": [
+   "N3",
+   "N25"
+  ],
+  "verdict_chibi": "部分成立",
+  "verdict_tall": "成立",
+  "note": "ちびは前屈が浅く（半しゃがみ寄り）深さ不足。等身は約90度の前屈と骨盤の後方突出が揃った。",
+  "series": "PT-X19",
+  "spec": "bending deeply forward at the hips with both knees slightly bent and the feet together on the floor, the pelvis pushed back, the back rounded as the trunk folds forward, the head reaching forward beyond the feet while the pelvis stays back over the heels, both arms hanging forward with the elbows bent and the hands in front of the knees, head in profile, chin tucked, gaze down and forward."
+ },
+ {
+  "id": "C2",
+  "source_name": "中腰-2",
+  "category": "中腰",
+  "plain": "両足を床に平らにつけ、腰をかかとの近くまで落とした深いしゃがみ。体は膝の上へ前傾する。",
+  "vocab": [
+   "N26"
+  ],
+  "verdict_chibi": "成立",
+  "verdict_tall": "部分成立",
+  "note": "等身はかかとが浮いてつま先立ちしゃがみになり、「両足平らに接地」が落ちた。",
+  "series": "PT-X20",
+  "spec": "squatting deeply with both knees bent deeply and both feet flat on the floor, the pelvis lowered close to the heels and tilted forward, the trunk leaning forward over the knees with the spine rounded, both arms hanging in front of the knees with the elbows bent and the hands at the knees and shins, head turned to the figure's left, chin tucked, gaze forward and down."
+ },
+ {
+  "id": "C3",
+  "source_name": "中腰-3",
+  "category": "中腰",
+  "plain": "片脚で立ち、もう片脚は後ろで交差してつま先立ち。腰から約90度に深く前屈する。",
+  "vocab": [
+   "N3",
+   "N10",
+   "N25"
+  ],
+  "verdict_chibi": "部分成立",
+  "verdict_tall": "成立",
+  "note": "ちびは支持膝が曲がり前屈も浅い。等身は90度前屈と後ろ交差つま先立ちが読めた。",
+  "series": "PT-X19",
+  "spec": "standing on the figure's left leg with the knee straight, the figure's right leg crossed behind with the knee bent, resting on tiptoe with the heel raised, bending forward about ninety degrees at the hips, the pelvis pushed back, the back slightly rounded, the head reaching far forward beyond the feet while the pelvis stays back over the heels, the left arm hanging with the hand near the knee, the right arm bent at the side, head down, gaze at the ground."
+ },
+ {
+  "id": "C4",
+  "source_name": "中腰-4",
+  "category": "中腰",
+  "plain": "膝を大きく開いて深くしゃがみ、腰を低く落とす。両腕は膝の間へ垂れる。",
+  "vocab": [
+   "N26",
+   "N27"
+  ],
+  "verdict_chibi": "成立",
+  "verdict_tall": "成立",
+  "note": "",
+  "series": "PT-X20",
+  "spec": "squatting deeply with both knees bent deeply and opened wide apart, both feet flat on the floor, the pelvis low and tilted forward with the hips pushed back, the trunk leaning forward over the knees with the spine rounded, both arms hanging between the knees with the hands at the feet and shins, head down, gaze at the ground."
+ },
+ {
+  "id": "C5",
+  "source_name": "中腰-5",
+  "category": "中腰",
+  "plain": "膝をほどほどに曲げ、背筋をまっすぐに保ったまま体を半分ほど前へ傾ける。両手は膝の上。",
+  "vocab": [
+   "N28"
+  ],
+  "verdict_chibi": "部分成立",
+  "verdict_tall": "成立",
+  "note": "ちびは前傾が弱く直立寄り。等身は背まっすぐの中前傾と膝への手が着地した。",
+  "series": "PT-X19",
+  "spec": "standing with both knees bent moderately and both feet flat on the floor, the legs slightly apart front and back, the pelvis pushed back, the trunk leaning forward about halfway with the spine kept nearly straight and a slight arch remaining at the waist, both arms hanging forward with the hands resting on the knees, head in profile, chin level, gaze forward."
+ },
+ {
+  "id": "C6",
+  "source_name": "中腰-6",
+  "category": "中腰",
+  "plain": "脚を大きく開いて深く前屈し、両手も床について四点で支える。体はほぼ水平。",
+  "vocab": [
+   "N29"
+  ],
+  "verdict_chibi": "成立",
+  "verdict_tall": "成立",
+  "note": "",
+  "series": "PT-X19",
+  "spec": "bending forward about ninety degrees at the hips with the legs opened wide, the knees slightly bent and both feet flat on the floor with the toes pointing outward, the pelvis high and tilted forward with the hips up and back, the trunk held nearly horizontal with the back gently rounded, both arms stretched straight down with both hands placed flat on the floor, sharing the weight with the feet, head down, gaze at the floor."
+ },
+ {
+  "id": "C7",
+  "source_name": "中腰-7",
+  "category": "中腰",
+  "plain": "膝を開いて深くしゃがみ、片手は足の間の床について支え、もう片手は顎へ。",
+  "vocab": [
+   "N26",
+   "N27",
+   "N29"
+  ],
+  "verdict_chibi": "成立",
+  "verdict_tall": "成立",
+  "note": "ちびは頭の向き（左向き）が弱い。",
+  "series": "PT-X20",
+  "spec": "squatting deeply with both knees opened wide and both feet flat on the floor, the pelvis low and tilted forward, the trunk leaning forward with the spine rounded, the figure's right arm stretched straight down with the hand placed flat on the floor between the feet, sharing the weight, the shoulder on that side dropped, the figure's left arm bent with the hand at the chin, head turned to the figure's left, gaze forward and down."
+ },
+ {
+  "id": "C8",
+  "source_name": "中腰-8",
+  "category": "中腰",
+  "plain": "片脚は深くしゃがみ、もう片脚は膝立ちで後ろへ伸ばす、左右で形の違う複合支持。片手は床について体を支える。",
+  "vocab": [
+   "N6"
+  ],
+  "verdict_chibi": "部分成立",
+  "verdict_tall": "部分成立",
+  "note": "複合支持そのものは従来の疎な指定でも着地した。新語彙の差はすね・足先と手の位置の細部の再現に留まり、骨盤の傾き＋回転（N6）そのものは改善しなかった。",
+  "series": null,
+  "spec": "crouching very low, the figure's right leg squatting with the knee deeply bent and the foot flat on the floor as the main support, the figure's left leg kneeling with the knee on the floor, the shin lying flat along the floor and the toes stretched out behind, bearing almost no weight, the pelvis low, tilted and rotated with the right side higher and the left side lower and swung back, the spine bending sideways toward the figure's right, the right shoulder dropped low, the figure's right arm stretched straight down with the hand placed flat on the floor, sharing the weight with the squatting foot, the left arm bent with the hand at the belly, head turned to the figure's right, chin level."
+ },
+ {
+  "id": "C9",
+  "source_name": "中腰-9",
+  "category": "中腰",
+  "plain": "深くしゃがみ、前の脚は足裏全体で、後ろの脚はつま先立ちで添える。両腕は膝の前から床近くへ伸ばす。",
+  "vocab": [
+   "N22",
+   "N26"
+  ],
+  "verdict_chibi": "部分成立",
+  "verdict_tall": "部分成立",
+  "note": "前後足の分担（主支持足は平ら・後脚はつま先立ち）が読み分けられず、等身は両足ともつま先立ちにずれた。",
+  "series": "PT-X20",
+  "spec": "squatting deeply with both knees deeply bent, the pelvis lowered close to the heels and tilted forward with the hips pushed back, the figure's left foot flat on the floor as the main support, the figure's right leg behind with the heel raised, resting on tiptoe, the trunk leaning forward with the upper back rounded, both arms stretched straight down in front of the knees with the hands reaching toward the floor, head in profile, chin tucked, gaze at the ground."
+ },
+ {
+  "id": "C10",
+  "source_name": "中腰-10",
+  "category": "中腰",
+  "plain": "ほぼ片脚だけで立ち、もう片脚は後ろで交差してつま先立ち。腰から約90度に深く前屈し、後ろ脚の足裏が見える。",
+  "vocab": [
+   "N3",
+   "N10",
+   "N25"
+  ],
+  "verdict_chibi": "部分成立",
+  "verdict_tall": "成立",
+  "note": "ちびは前屈の深さ不足。等身は後ろ交差・つま先立ち・足裏見せ・頭の前方突出が揃った。",
+  "series": "PT-X19",
+  "spec": "standing almost entirely on the figure's left leg with the knee straight and the foot flat on the floor, the figure's right leg crossed behind with the knee bent and the toes extended, resting on tiptoe with the heel raised and the sole showing, bending forward about ninety degrees at the hips, the pelvis high and tilted forward with the hips pushed back, the back rounded, the head reaching far forward beyond the supporting foot, both arms hanging forward with the elbows slightly bent and the hands at the knees and shins, head down, gaze at the floor."
+ },
+ {
+  "id": "K1",
+  "source_name": "膝-1",
+  "category": "膝",
+  "plain": "両膝とすねを床につけ、背筋をまっすぐに立てた膝立ち。片手はこめかみへ。",
+  "vocab": [
+   "N30"
+  ],
+  "verdict_chibi": "成立",
+  "verdict_tall": "成立",
+  "note": "",
+  "series": "PT-X21",
+  "spec": "kneeling upright on both knees with both shins flat on the floor behind and the feet stretched back, the pelvis above the knees and nearly level, the trunk upright with the spine straight, the figure's right arm bent with the elbow out and the hand at the temple, the left arm hanging straight at the side with the hand beside the hip, head turned slightly sideways, gaze forward."
+ },
+ {
+  "id": "K2",
+  "source_name": "膝-2",
+  "category": "膝",
+  "plain": "片膝立ちのランジ。前の脚は膝を高く上げて足裏を床に、後ろの脚は膝をついてすねを後ろへ伸ばす。両手は頭の後ろで組む。",
+  "vocab": [
+   "N31"
+  ],
+  "verdict_chibi": "成立",
+  "verdict_tall": "成立",
+  "note": "",
+  "series": "PT-X21",
+  "spec": "kneeling in a lunge, the figure's right leg in front with the knee raised high and the foot flat on the floor, the shin nearly vertical, the figure's left knee on the floor with the shin stretched back along the floor, the pelvis low between the front foot and the back knee, tilted slightly forward, the trunk nearly upright leaning slightly forward, both arms raised overhead with the elbows bent and the hands clasped behind the head, head turned sideways and slightly down, gaze forward and slightly down."
+ },
+ {
+  "id": "K3",
+  "source_name": "膝-3",
+  "category": "膝",
+  "plain": "両膝と両手をついた四つん這い。背中は水平で、重心は膝と手の四角形の中。",
+  "vocab": [
+   "N32"
+  ],
+  "verdict_chibi": "成立",
+  "verdict_tall": "成立",
+  "note": "",
+  "series": "PT-X21",
+  "spec": "on all fours, both knees on the floor directly under the pelvis with the shins stretched back and the toes on the floor, both hands placed flat on the floor with the arms nearly vertical and the elbows straight, the pelvis high, the back held horizontal with a slight arch at the waist, the weight resting inside the rectangle of the knees and hands, head down, gaze at the floor ahead."
+ },
+ {
+  "id": "K4",
+  "source_name": "膝-4",
+  "category": "膝",
+  "plain": "片膝を前に出し、もう片脚は後ろで膝をついて長く伸ばす。体は前へ倒れ気味で、両手は頭の上で合わせる。",
+  "vocab": [
+   "N31"
+  ],
+  "verdict_chibi": "部分成立",
+  "verdict_tall": "部分成立",
+  "note": "前膝の支点・後脚の伸ばし・頭上で合わせる掌は着地したが、体幹の側屈＋前屈の混ざりは弱く、ほぼ直立の読みになった。",
+  "series": "PT-X21",
+  "spec": "kneeling with the figure's right knee forward as the pivot, the figure's left leg stretched back with the knee on the floor and the shin stretched far back along the floor, the pelvis low, the trunk leaning forward with the spine bent sideways and forward, the shoulder line tilted, both arms raised overhead with the elbows bent and the palms brought together above the head, head bowed, gaze down, the weight resting toward the front knee."
+ },
+ {
+  "id": "K5",
+  "source_name": "膝-5",
+  "category": "膝",
+  "plain": "後ろの脚はまっすぐ伸ばして足裏を床に、前の脚は膝を曲げて足を浮かせる。片手を床につき、体を強くねじって肩越しに後ろを向く。",
+  "vocab": [
+   "N11",
+   "N12",
+   "N13"
+  ],
+  "verdict_chibi": "部分成立",
+  "verdict_tall": "部分成立",
+  "note": "前脚の浮き（N12）は全件で着地せず、前足はすべて接地した。三点支持の三角形（N11）も一部でのみ成立。",
+  "series": null,
+  "spec": "kneeling with the figure's left leg stretched straight back along the floor with the foot flat on the floor, the figure's right leg bent in front with the knee raised and the foot lifted clear of the floor, the sole of the right foot facing backward, the figure's right hand placed flat on the floor beside the right knee, sharing the weight with the back foot so the weight rests on the triangle of the back foot, the front hand and the pelvis, the pelvis tilted with the left side stretched long, the chest faces forward while the pelvis angles away, the spine twisted strongly between them, the figure's left arm bent with the hand near the waist, the head turned back over the right shoulder, gaze backward and slightly down."
+ },
+ {
+  "id": "K6",
+  "source_name": "膝-6",
+  "category": "膝",
+  "plain": "両膝をつき、片膝を前に、もう片脚は折りたたんですねを後ろへ伸ばす。背筋はまっすぐで片手はこめかみへ。",
+  "vocab": [
+   "N33"
+  ],
+  "verdict_chibi": "成立",
+  "verdict_tall": "成立",
+  "note": "",
+  "series": "PT-X21",
+  "spec": "kneeling with both knees on the floor opened front and back, the figure's right knee placed forward, the figure's left leg folded with the shin stretched back along the floor, the pelvis low and slightly tilted, the trunk upright with the back straight, the figure's right arm bent with the hand at the temple, the left arm hanging at the side, the right shoulder slightly higher, head turned sideways, gaze forward and slightly down, the weight resting between both knees."
+ },
+ {
+  "id": "K7",
+  "source_name": "膝-7",
+  "category": "膝",
+  "plain": "両膝をつき、お尻をかかとの上に落として座る。両脛は後方へ伸び、背筋はまっすぐ。",
+  "vocab": [
+   "N34"
+  ],
+  "verdict_chibi": "成立",
+  "verdict_tall": "成立",
+  "note": "",
+  "series": "PT-X21",
+  "spec": "kneeling with both knees on the floor and both shins flat on the floor behind, the pelvis lowered to rest on the heels, low and nearly level, the trunk upright with the spine straight, both arms hanging straight at the sides with the hands beside the knees and thighs, head turned sideways, gaze forward."
+ },
+ {
+  "id": "K8",
+  "source_name": "膝-8",
+  "category": "膝",
+  "plain": "片膝立ちのランジ。体はまっすぐ立て、片手はこめかみへ、もう片手は前の膝のそばへ。",
+  "vocab": [
+   "N31"
+  ],
+  "verdict_chibi": "成立",
+  "verdict_tall": "成立",
+  "note": "",
+  "series": "PT-X21",
+  "spec": "kneeling in a lunge, the figure's right leg in front with the knee raised and the foot flat on the floor, the shin nearly vertical, the figure's left knee on the floor with the shin stretched back along the floor, the pelvis low, the trunk upright, the figure's right arm bent with the hand at the temple, the left arm lowered with the hand beside the front knee, the right shoulder slightly higher, head facing forward, gaze forward."
+ },
+ {
+  "id": "K9",
+  "source_name": "膝-9",
+  "category": "膝",
+  "plain": "両足裏を床につけ、両膝を深く曲げて腰をかかと近くまで落とした深いしゃがみ。体は前へ倒れる。",
+  "vocab": [
+   "N26"
+  ],
+  "verdict_chibi": "成立",
+  "verdict_tall": "部分成立",
+  "note": "等身は両足つま先立ちにずれた（深しゃがみで「平らに接地」が落ちる癖）。",
+  "series": "PT-X20",
+  "spec": "squatting deeply on both feet with both soles flat on the floor and both knees bent deeply, the pelvis lowered close to the heels, the trunk leaning forward with the spine rounded mainly at the chest, both arms hanging forward with the elbows bent and the hands lowered between the knees, head down, gaze at the floor ahead, the weight resting on both soles."
+ },
+ {
+  "id": "K10",
+  "source_name": "膝-10",
+  "category": "膝",
+  "plain": "両膝をついて体を前へ折りたたむ。片手も床について支え、頭は深く下げる。",
+  "vocab": [
+   "N35"
+  ],
+  "verdict_chibi": "成立",
+  "verdict_tall": "成立",
+  "note": "",
+  "series": "PT-X21",
+  "spec": "kneeling on both knees with both shins stretched back along the floor, the trunk folded forward from the knees, the pelvis high above the knees, the spine rounded from the waist to the chest, the figure's right arm stretched straight down with the hand placed flat on the floor, sharing the weight with the knees, the figure's left arm bent beneath the chest, head bowed deeply, gaze down, the weight resting between the knees and the hand."
+ },
+ {
+  "id": "S1",
+  "source_name": "座-1",
+  "category": "座",
+  "plain": "床に座って両膝を立て、両腕を膝の上で交差させて手を反対の肩へ。体は前へ丸まる。",
+  "vocab": [
+   "N36"
+  ],
+  "verdict_chibi": "部分成立",
+  "verdict_tall": "部分成立",
+  "note": "脊柱の丸まりが両トラックとも弱く直立寄り。ちびは交差した手が反対の肩でなく膝・腕にずれた。",
+  "series": "PT-X22",
+  "spec": "sitting on the floor with both knees raised and both feet flat on the floor, the pelvis resting on the floor, the trunk leaning forward with the spine rounded, both arms crossed over the knees with each hand at the opposite shoulder, head turned sideways, gaze forward, the weight resting between the hips and both feet."
+ },
+ {
+  "id": "S2",
+  "source_name": "座-2",
+  "category": "座",
+  "plain": "椅子に座るような姿勢。片足は床に平らに、もう片足は座面の下へ垂らす、左右で違う脚の形。",
+  "vocab": [
+   "N37"
+  ],
+  "verdict_chibi": "部分成立",
+  "verdict_tall": "部分成立",
+  "note": "椅子自体は描かれたが、脚の非対称（片足は床・片足は垂れる）は両トラックとも落ち、脚組みなどに解消した。",
+  "series": null,
+  "spec": "sitting on a chair with the pelvis high, the trunk upright leaning very slightly back, the figure's right leg with the thigh held horizontal in front, the knee bent and the foot flat on the floor, the figure's left leg lowered with the knee bent and the foot hanging down below the seat, both arms lowered with the hands on the knees and thighs, head turned sideways, gaze forward."
+ },
+ {
+  "id": "S3",
+  "source_name": "座-3",
+  "category": "座",
+  "plain": "床にあぐらをかいて座る。背筋はまっすぐ、片手は膝の上。",
+  "vocab": [
+   "N38"
+  ],
+  "verdict_chibi": "成立",
+  "verdict_tall": "成立",
+  "note": "",
+  "series": "PT-X22",
+  "spec": "sitting cross-legged on the floor, both thighs opened outward with the knees bent and the shins crossed in front, the soles near the floor, the pelvis resting on the floor, the trunk upright with the spine straight, the figure's right arm lowered with the hand on the knee, the left arm bent in front of the body, head turned sideways, gaze forward and slightly down, the weight resting on the hips."
+ },
+ {
+  "id": "S4",
+  "source_name": "座-4",
+  "category": "座",
+  "plain": "床に座って両膝を立て、脚を左右へ大きく開く。体は前へ丸まり、両手は足のそばへ。",
+  "vocab": [
+   "N27",
+   "N36"
+  ],
+  "verdict_chibi": "部分成立",
+  "verdict_tall": "成立",
+  "note": "ちびは膝の開きが弱く通常の膝立てに寄った。",
+  "series": "PT-X22",
+  "spec": "sitting on the floor with both knees raised and opened wide to the sides, both feet flat on the floor, the pelvis resting on the floor, the trunk leaning forward with the spine rounded, both arms hanging down between the legs with the hands at the feet, head bowed, gaze down, the weight resting between the hips and both feet."
+ },
+ {
+  "id": "S5",
+  "source_name": "座-5",
+  "category": "座",
+  "plain": "床に座り、片脚は前へまっすぐ伸ばし、もう片脚は太ももの下へ折りたたむ。体は少し後ろへ倒れる。",
+  "vocab": [
+   "N39"
+  ],
+  "verdict_chibi": "部分成立",
+  "verdict_tall": "部分成立",
+  "note": "片脚伸ばし・片脚折り・胸の手は着地したが、体幹の後倒れと骨盤の後傾が両トラックとも弱い。",
+  "series": "PT-X22",
+  "spec": "sitting on the floor with the figure's right leg stretched straight forward with the toes extended, the figure's left leg bent and folded beneath the thigh, the pelvis tilted back, the trunk leaning back with the spine slightly arched, the figure's right arm bent with the hand at the chest, the left arm lowered with the hand on the thigh, head turned sideways, gaze forward, the weight resting toward the hips."
+ },
+ {
+  "id": "S6",
+  "source_name": "座-6",
+  "category": "座",
+  "plain": "床に座って両脚を大きく開き、片手は顎へ、もう片手は後ろの床について体を支える。",
+  "vocab": [
+   "N15",
+   "N27"
+  ],
+  "verdict_chibi": "成立",
+  "verdict_tall": "部分成立",
+  "note": "後手支持（N15）は両トラックで着地。等身は両膝開きが非対称座りにずれた。",
+  "series": "PT-X22",
+  "spec": "sitting on the floor with both knees bent and the legs opened wide to the sides, the pelvis resting on the floor, the trunk upright, the figure's right arm bent with the hand at the chin, the figure's left arm stretched down behind the body with the hand flat on the floor, sharing the weight with the hips and both feet, the right shoulder slightly higher, the pelvis tilted slightly toward the supporting hand, head facing forward, gaze forward."
+ },
+ {
+  "id": "S7",
+  "source_name": "座-7",
+  "category": "座",
+  "plain": "両膝を立てて足裏を床につけ、お尻を床から浮かせたまま体を大きく後ろへ倒す。後ろについた片手と両足で支える。",
+  "vocab": [
+   "N14",
+   "N15",
+   "N16"
+  ],
+  "verdict_chibi": "部分成立",
+  "verdict_tall": "部分成立",
+  "note": "後手支持（N15）は全件で着地し後傾も出たが、読みは約25〜35度相当で観察の約45度に届かない。骨盤の浮き（N14）は0件で、全件が床に座る形に解消した。",
+  "series": null,
+  "spec": "sitting with both knees raised and both feet flat on the floor, the pelvis lifted clear of the floor and touching nothing, held in the air, the upper body leaning far back with the spine arched at the waist, the figure's right arm stretched straight down behind the body with the hand flat on the floor, sharing the weight with both feet, the figure's left arm bent with the hand resting on the thigh, the head raised, gaze up and forward."
+ },
+ {
+  "id": "S8",
+  "source_name": "座-8",
+  "category": "座",
+  "plain": "つま先立ちに近い深いしゃがみ座り。かかとが浮き、体は前へ倒れて背中が丸まる。",
+  "vocab": [
+   "N26"
+  ],
+  "verdict_chibi": "成立",
+  "verdict_tall": "成立",
+  "note": "",
+  "series": "PT-X20",
+  "spec": "squatting deeply with the pelvis high and both knees bent deeply, both feet on tiptoe with the heels raised and the toes on the floor, the trunk leaning forward with the back rounded mainly at the upper back, both arms stretched straight down in front with the hands at the knees, head down, gaze down, the weight resting on the toes."
+ },
+ {
+  "id": "S9",
+  "source_name": "座-9",
+  "category": "座",
+  "plain": "床に座り、片脚を横へまっすぐ伸ばして足裏を見せる。片手は後ろの床につき、肩越しに後ろを振り向く。",
+  "vocab": [
+   "N15",
+   "N40"
+  ],
+  "verdict_chibi": "部分成立",
+  "verdict_tall": "成立",
+  "note": "ちびは肩越しの振り向きが弱い。片脚横伸ばし・足裏見せ・後手支持・あごの手は両トラックで着地した。",
+  "series": "PT-X22",
+  "spec": "sitting on the floor with the figure's right leg stretched straight out to the side with the sole showing, the figure's left leg bent with the foot flat on the floor, the pelvis resting on the floor with the stretched side lower, the trunk leaning slightly back with the spine twisted slightly, the figure's left arm stretched down behind the body with the hand flat on the floor, sharing the weight, the figure's right arm bent with the hand at the chin, the head turned back over the shoulder, gaze backward."
+ },
+ {
+  "id": "S10",
+  "source_name": "座-10",
+  "category": "座",
+  "plain": "床に座り、片膝を立て、もう片脚は下へ折りたたむ。体は立てた膝の方へ前へ倒れる。",
+  "vocab": [
+   "N36",
+   "N39"
+  ],
+  "verdict_chibi": "成立",
+  "verdict_tall": "成立",
+  "note": "",
+  "series": "PT-X22",
+  "spec": "sitting on the floor with the figure's right knee raised and the foot flat on the floor, the figure's left leg folded beneath the body, the pelvis resting on the floor, the trunk leaning forward toward the raised knee with the spine rounded, the shoulder on the raised-knee side higher, the figure's right arm bent with the hand at the shoulder and chin, the left arm lowered with the hand beside the knee, head bowed, gaze down, the weight resting between the hips and the raised foot."
+ },
+ {
+  "id": "L1",
+  "source_name": "寝-1",
+  "category": "寝",
+  "plain": "仰向けに寝て両膝を立てる。両腕は胸の前で曲げ、手は胸・肩のそば。",
+  "vocab": [
+   "N41"
+  ],
+  "verdict_chibi": "成立",
+  "verdict_tall": "部分成立",
+  "note": "等身は膝立ては出たが足裏が平らに接地せず、脚が斜めに伸びて足先が浮き気味になった。",
+  "series": "PT-X24",
+  "spec": "lying on the back on the floor with the pelvis and back resting on the floor, both knees raised high and both feet flat on the floor, the spine nearly flat with the waist close to the floor, both arms bent in front of the chest with the hands at the chest and shoulders, head facing up, gaze up."
+ },
+ {
+  "id": "L2",
+  "source_name": "寝-2",
+  "category": "寝",
+  "plain": "うつ伏せに寝て両脚を後ろへ伸ばし、足裏を上へ。両腕は顔の横へ、頭は横向き。片脚がもう片脚に少し重なる。",
+  "vocab": [
+   "N42"
+  ],
+  "verdict_chibi": "部分成立",
+  "verdict_tall": "成立",
+  "note": "ちびは脚が膝曲がりにずれて「伸ばして足裏を上」が弱い。等身は脚の重なりと骨盤の微妙な捻れまで着地した。",
+  "series": "PT-X23",
+  "spec": "lying face down on the floor with the pelvis and belly resting on the floor, both legs stretched back with the soles facing up, the waist slightly arched, both arms stretched forward with the elbows bent and the hands in front of the head beside the face, head turned sideways, gaze forward, one knee bent very slightly so that foot rests over the other leg, the pelvis twisted very slightly."
+ },
+ {
+  "id": "L3",
+  "source_name": "寝-3",
+  "category": "寝",
+  "plain": "うつ伏せで、片脚は後ろへまっすぐ、もう片脚は膝を曲げてすねを上へ上げる。足裏が上を向く。",
+  "vocab": [
+   "N42",
+   "N43"
+  ],
+  "verdict_chibi": "部分成立",
+  "verdict_tall": "成立",
+  "note": "ちびは下腿上げの向きが落ち、曲げた脚が横に倒れた。等身は片脚伸ばしと下腿上げが明確。",
+  "series": "PT-X23",
+  "spec": "lying face down on the floor with the pelvis resting on the floor and the waist arched, the figure's right leg stretched straight back, the figure's left leg bent at the knee with the lower leg raised upward and the sole facing up, both arms stretched forward with the elbows bent and the hands in front of the face, head turned sideways, gaze forward."
+ },
+ {
+  "id": "L4",
+  "source_name": "寝-4",
+  "category": "寝",
+  "plain": "仰向けで両膝を曲げて左右へ開き、脚を交差させる。片方のすねがもう片方の太ももを横切る。",
+  "vocab": [
+   "N41"
+  ],
+  "verdict_chibi": "部分成立",
+  "verdict_tall": "不成立",
+  "note": "等身は仰向けが崩れて横向きに解消した（全ポーズ中、唯一の不成立）。ちびも膝の左右への開きが弱い。",
+  "series": "PT-X24",
+  "spec": "lying on the back on the floor with the pelvis and back resting on the floor, both knees bent and opened to the sides and crossed, one shin lying across the other thigh with the feet overlapping, the spine flat, both arms bent in front of the chest with the hands at the shoulders and chest, head facing up, gaze up."
+ },
+ {
+  "id": "L5",
+  "source_name": "寝-5",
+  "category": "寝",
+  "plain": "横向きに寝る。腰は真横を向くのに胸は正面へ開く、ねじれのある横寝。上側の脚は膝を前へ出し、下側の脚はまっすぐ伸ばす。",
+  "vocab": [
+   "N17",
+   "N18",
+   "N19"
+  ],
+  "verdict_chibi": "部分成立",
+  "verdict_tall": "成立",
+  "note": "横向きの接地（N17）と上下脚の非対称（N19）はほぼ全件で着地。骨盤と胸の向きの分離（N18）は等身で明確、ちびでは中程度。",
+  "series": "PT-X25",
+  "spec": "lying on its left side on the floor, the side of the pelvis, thigh and shoulder resting on the floor, the pelvis facing fully sideways while the chest opens toward the viewer, the trunk twisted between the pelvis and the chest, the spine arched slightly with the chest open, the upper leg bent with the knee brought forward in front of the body, the lower leg stretched out straight beneath it, the lower arm bent with the hand tucked in front of the head, the upper arm resting along the body with the hand on the thigh, the head turned toward the viewer."
+ },
+ {
+  "id": "L6",
+  "source_name": "寝-6",
+  "category": "寝",
+  "plain": "うつ伏せで両膝を曲げ、すねを上へ立てる。前腕を床について胸を持ち上げる。",
+  "vocab": [
+   "N42",
+   "N43",
+   "N44"
+  ],
+  "verdict_chibi": "部分成立",
+  "verdict_tall": "成立",
+  "note": "ちびは前腕支持の胸上げ（N44）が弱く、胸が床に残った。等身は両下腿上げと胸上げが揃った。",
+  "series": "PT-X23",
+  "spec": "lying face down on the floor with the pelvis and the fronts of the thighs resting on the floor, the waist arched, both knees bent with both lower legs raised upward nearly vertical and the soles facing up, both forearms resting flat on the floor, lifting the chest up, head facing forward, gaze forward."
+ },
+ {
+  "id": "L7",
+  "source_name": "寝-7",
+  "category": "寝",
+  "plain": "お尻を床につけ両膝を立てた、半分起き上がった姿勢。体は後ろへ倒れ、頭も後ろを向く。",
+  "vocab": [
+   "N45"
+  ],
+  "verdict_chibi": "成立",
+  "verdict_tall": "成立",
+  "note": "",
+  "series": "PT-X24",
+  "spec": "half-risen sitting on the floor with the pelvis resting on the floor and both knees raised with both feet flat on the floor, the trunk leaned back with the back slightly arched, both arms lowered with the hands beside the knees, the head turned nearly backward, gaze backward, the weight resting between the hips and both feet."
+ },
+ {
+  "id": "L8",
+  "source_name": "寝-8",
+  "category": "寝",
+  "plain": "横向きに丸まって寝る胎児のような形。両膝を深く引き寄せ、背中はC字に丸まる。",
+  "vocab": [
+   "N17",
+   "N46"
+  ],
+  "verdict_chibi": "成立",
+  "verdict_tall": "部分成立",
+  "note": "等身は横向きにはなったが丸まりが緩く、くつろいだ横寝に寄った。胎児型の丸まりはちびの方が明確。",
+  "series": "PT-X25",
+  "spec": "curled up lying on its side on the floor, the side of the pelvis, thigh and shoulder resting on the floor, both knees drawn up deeply and bent with both feet together, the spine rounded in a C curve, one arm resting along the body with the hand on the thigh, the other arm bent, head bowed, gaze down."
+ },
+ {
+  "id": "L9",
+  "source_name": "寝-9",
+  "category": "寝",
+  "plain": "仰向けで両膝を立て、上体を半分ほど起こして前へ丸める。両手は耳のそばへ。",
+  "vocab": [
+   "N41",
+   "N47"
+  ],
+  "verdict_chibi": "部分成立",
+  "verdict_tall": "成立",
+  "note": "ちびは上体の起こしが浅い。等身は上体起こしと耳元の手が着地した。",
+  "series": "PT-X24",
+  "spec": "lying on the back on the floor with the pelvis resting on the floor, both knees raised high and both feet flat on the floor, the upper body raised about halfway and curled forward with the spine flexed, both arms bent with the hands at the ears, head facing forward, gaze forward, the weight resting between the hips and both feet."
+ },
+ {
+  "id": "L10",
+  "source_name": "寝-10",
+  "category": "寝",
+  "plain": "半分起き上がって体を後ろへ倒す。腰・胸・頭の向きが一段ずつずれていく、段階的なねじれのある姿勢。",
+  "vocab": [
+   "N15",
+   "N45",
+   "N48"
+  ],
+  "verdict_chibi": "部分成立",
+  "verdict_tall": "成立",
+  "note": "段階的な捻れ（N48）は等身で読み取れたが、ちびは段階性が弱い。後ろ手の支持は両トラックで着地。",
+  "series": "PT-X24",
+  "spec": "half-risen sitting on the floor with the pelvis resting on the floor and both knees raised with both feet flat on the floor, the trunk leaned back with a slight arch and twist, the pelvis facing forward while the chest angles away and the head turns further back over the shoulder, the twist increasing in stages from the pelvis to the chest to the head, the figure's right arm lowered with the hand flat on the floor sharing the weight, the figure's left arm bent with the hand at the head and temple, gaze backward."
+ }
+]
